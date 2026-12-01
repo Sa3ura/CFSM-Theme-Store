@@ -222,6 +222,24 @@
       "url": "https://github.com/howbit/stardew-monitor",
       "branch": "dist",
       "author": "howbit"
+    },
+    {
+      "id": "emerald-light",
+      "title": "Emerald Light",
+      "cover": "https://raw.githubusercontent.com/tanpengsccd/cf-server-monitor-theme-emerald-light/main/docs/screenshots/preview-light-showcase.png",
+      "tags": [
+        "Emerald",
+        "Light",
+        "Table",
+        "Realtime"
+      ],
+      "description": {
+        "zh-CN": "参考 Emerald 视觉风格重构的轻量化高密度主题。移除重型 3D WebGL 地球并内置本地性能开关；行视图支持简洁/详情分段切换、单多行密度、左侧冻结列与右侧固定操作列、列宽拖拽调宽、缺项纯留白占位与在线浅绿/离线浅红行底色；提供 5 槽对齐流量周期预估、9 维排序、三网多阶过渡色（仅超时标红）与详情弹窗。",
+        "en": "A lightweight, high-density theme styled after Emerald without heavy WebGL globe overhead. Includes local browser performance toggles, a freeze-pane Compact/Detail table with 1/2-line density, resizable columns, right-pinned actions, pure-blank missing slots, green/red online/offline row tints, 5-slot aligned traffic reset-day forecasting, 9-way sorting, multi-step latency colors (red for timeout only), and detail modals."
+      },
+      "url": "https://github.com/tanpengsccd/cf-server-monitor-theme-emerald-light",
+      "branch": "dist",
+      "author": "tanpengsccd"
     }
   ]
 }
