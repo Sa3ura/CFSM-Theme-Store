@@ -240,6 +240,24 @@
       "url": "https://github.com/tanpengsccd/cf-server-monitor-theme-emerald-light",
       "branch": "dist",
       "author": "tanpengsccd"
+    },
+    {
+      "id": "cfsmonond",
+      "title": "CFSMonond",
+      "cover": "https://raw.githubusercontent.com/sbich665/CFSMonond/main/docs/preview.png",
+      "tags": [
+        "Aqua",
+        "macOS",
+        "Skeuomorphic",
+        "Realtime"
+      ],
+      "description": {
+        "zh-CN": "OS X Mountain Lion / iOS 6 银蓝 Aqua 拟物风格主题。配备立体窗口边框、高光控件与内凹分组数据框，支持 7 种语言、分组与区域筛选、6 维排序、0–8 条探测线路延时与丢包小图、弹窗详情与 10 分钟~7 天历史曲线、GPU 与磁盘 I/O 展示，以及登录后的可视化与 JSON 主题设置。",
+        "en": "An OS X Mountain Lion / iOS 6 silver-blue Aqua skeuomorphic theme featuring beveled window borders, glossy controls, and recessed metric panels. Supports 7 languages, group and region filters, 6-way sorting, 0–8 probe latency and loss sparklines, modal details with 10m–7d history charts, GPU and disk I/O views, plus visual and JSON theme settings."
+      },
+      "url": "https://github.com/sbich665/CFSMonond",
+      "branch": "dist",
+      "author": "sbich665"
     }
   ]
 }
